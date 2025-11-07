@@ -1,0 +1,18 @@
+Thu Oct 30 11:18:11 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 11:23:25 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 11:27:07 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 11:29:05 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 11:30:18 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 11:33:46 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 11:49:17 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 12:22:10 2025 [53424][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 12:38:35 2025 [53424][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 12:38:48 2025 [53424][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 12:54:28 2025 [53424][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 12:54:42 2025 [53424][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 12:57:08 2025 [53424][1][FATAL] Exception handling in C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php:397
+Thu Oct 30 12:57:08 2025 [53424][1][FATAL] Exception in Controller: Subpanel was not defined
+Thu Oct 30 12:57:14 2025 [53424][1][FATAL] Exception handling in C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php:397
+Thu Oct 30 12:57:14 2025 [53424][1][FATAL] Exception in Controller: Subpanel was not defined
+Thu Oct 30 13:04:37 2025 [53424][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Thu Oct 30 13:04:50 2025 [53424][1][FATAL] createRelationshipMeta: Metadata for table  does not exist

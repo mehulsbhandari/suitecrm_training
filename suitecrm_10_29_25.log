@@ -1,0 +1,51 @@
+Wed Oct 29 11:15:21 2025 [10104][1][FATAL] Email address save error
+Wed Oct 29 11:22:18 2025 [10104][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Wed Oct 29 11:22:18 2025 [10104][1][SECURITY] Setting logger_file_ext to '.log'.
+Wed Oct 29 11:22:18 2025 [10104][1][SECURITY] Setting logger_file_name to ''.
+Wed Oct 29 11:22:18 2025 [10104][1][SECURITY] Log file extension can't be blank.
+Wed Oct 29 11:25:15 2025 [10104][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 11:25:54 2025 [10104][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 11:28:36 2025 [10104][1][FATAL] Mysqli_query failed.
+Wed Oct 29 11:28:36 2025 [10104][1][FATAL]  Query Failed: SELECT date_modified FROM outbound_email WHERE id='728db624-dfc2-7ff1-8983-68fb1e252cc9' AND modified_user_id != '1' AND (modified_user_id != '' OR date_modified > ''): MySQL error 1525: Incorrect DATETIME value: ''
+Wed Oct 29 11:29:47 2025 [10104][1][SECURITY] Email Error: Not authorized to use Outbound Account "system"
+Wed Oct 29 11:29:47 2025 [10104][1][SECURITY] User Administrator attempted to send an email using incorrect email account settings in which they do not have access to.
+Wed Oct 29 11:30:07 2025 [10104][1][SECURITY] Email Error: Not authorized to use Outbound Account "system"
+Wed Oct 29 11:30:07 2025 [10104][1][SECURITY] User Administrator attempted to send an email using incorrect email account settings in which they do not have access to.
+Wed Oct 29 11:30:50 2025 [10104][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 11:32:15 2025 [10104][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "IMAP open error: Can not authenticate to IMAP server: Empty startup greeting (imap.gmail.com:993)"
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "IMAP open error | debug data"
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "ImapHandler:open: {imap.gmail.com:993\/service=imap\/notls\/novalidate-cert\/secure}INBOX"
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "ImapHandler:open: mehulsbhandari10@gmail.com"
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "ImapHandler:open: password is empty: no"
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "ImapHandler:open: 0"
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "IMAP open error | debug data end "
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "IMAP open error:Can not authenticate to IMAP server: Empty startup greeting (imap.gmail.com:993)"
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:37:23 2025 [10104][1][FATAL] An Imap error detected: "Can not authenticate to IMAP server: Empty startup greeting (imap.gmail.com:993)"
+Wed Oct 29 11:37:43 2025 [10104][1][FATAL] An Imap error detected: "IMAP close error"
+Wed Oct 29 11:38:31 2025 [10104][1][FATAL] An Imap error detected: "IMAP close error"
+Wed Oct 29 11:38:37 2025 [10104][1][FATAL] An Imap error detected: "IMAP close error"
+Wed Oct 29 11:40:01 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:40:01 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:40:57 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:40:57 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:41:14 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:41:14 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:41:26 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:41:26 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:41:54 2025 [10104][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Wed Oct 29 11:42:38 2025 [10104][1][FATAL] SugarPHPMailer encountered an error: Invalid address:  (Reply-To): 
+Wed Oct 29 11:42:45 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 11:42:45 2025 [10104][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Wed Oct 29 12:03:48 2025 [10104][1][FATAL] create_tables: Metadata for table  does not exist
+Wed Oct 29 12:03:48 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Wed Oct 29 12:03:56 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Wed Oct 29 12:03:58 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Wed Oct 29 12:04:06 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Wed Oct 29 12:09:27 2025 [10104][1][FATAL] Class Connectors does not exist, unable to rename.
+Wed Oct 29 12:09:27 2025 [10104][1][FATAL] Class Version does not exist, unable to rename.
+Wed Oct 29 12:09:27 2025 [10104][1][FATAL] Class CustomFields does not exist, unable to rename.
+Wed Oct 29 12:39:04 2025 [10104][1][FATAL] createRelationshipMeta: Metadata for table  does not exist

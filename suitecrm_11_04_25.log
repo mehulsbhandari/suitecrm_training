@@ -1,0 +1,15 @@
+Tue Nov  4 11:33:53 2025 [21716][1][FATAL] log call at: modules/EmailMan/tpls/config.tpl - styleChecked is not set
+Tue Nov  4 11:36:58 2025 [21716][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 11:37:07 2025 [21716][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 11:37:16 2025 [21716][1][FATAL] An Imap error detected: "IMAP close error"
+Tue Nov  4 12:51:31 2025 [21716][1][FATAL] Exception handling in C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php:397
+Tue Nov  4 12:51:31 2025 [21716][1][FATAL] Exception in Controller: There is no action by that name: index
+Tue Nov  4 12:52:12 2025 [21716][1][FATAL] Exception handling in C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php:397
+Tue Nov  4 12:52:12 2025 [21716][1][FATAL] Exception in Controller: There is no action by that name: index
+Tue Nov  4 12:52:36 2025 [21716][1][FATAL] Exception handling in C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php:397
+Tue Nov  4 12:52:36 2025 [21716][1][FATAL] Exception in Controller: There is no action by that name: index
+Tue Nov  4 12:56:01 2025 [21716][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Tue Nov  4 12:58:03 2025 [21716][1][FATAL] Exception handling in C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php:397
+Tue Nov  4 12:58:03 2025 [21716][1][FATAL] Exception in Controller: There is no action by that name: index
+Tue Nov  4 12:59:38 2025 [21716][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Tue Nov  4 13:02:01 2025 [21716][1][FATAL] createRelationshipMeta: Metadata for table  does not exist

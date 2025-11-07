@@ -1,0 +1,52 @@
+Fri Oct 24 12:08:02 2025 [31044][1][SECURITY] OutboundEmail::checkSavePermissions - not logged in - skipping check
+Fri Oct 24 12:08:02 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID 1, boolean given
+Fri Oct 24 12:08:02 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:08:16 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID seed_jim_id, boolean given
+Fri Oct 24 12:08:16 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:08:16 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID seed_sarah_id, boolean given
+Fri Oct 24 12:08:16 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:08:17 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID seed_sally_id, boolean given
+Fri Oct 24 12:08:17 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:08:17 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID seed_max_id, boolean given
+Fri Oct 24 12:08:17 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:08:17 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID seed_will_id, boolean given
+Fri Oct 24 12:08:17 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:08:18 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID seed_chris_id, boolean given
+Fri Oct 24 12:08:18 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:11:03 2025 [31044][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Fri Oct 24 12:11:03 2025 [31044][1][SECURITY] Setting logger_file_ext to '.log'.
+Fri Oct 24 12:11:03 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Fri Oct 24 12:11:03 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Fri Oct 24 12:11:03 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Fri Oct 24 12:11:03 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Fri Oct 24 12:21:58 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:29:53 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 12:31:21 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 13:00:48 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 13:00:59 2025 [31044][1][FATAL] Email address save error
+Fri Oct 24 13:01:06 2025 [31044][1][FATAL] Email address save error
+Mon Oct 27 12:32:53 2025 [31044][-none-][FATAL] SECURITY: User authentication for admin failed
+Mon Oct 27 12:32:53 2025 [31044][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Mon Oct 27 12:32:56 2025 [31044][-none-][FATAL] SECURITY: User authentication for admin failed
+Mon Oct 27 12:32:56 2025 [31044][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[admin]
+Mon Oct 27 12:33:49 2025 [31044][-none-][FATAL] SECURITY: User authentication for suiteadmin failed
+Mon Oct 27 12:33:49 2025 [31044][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[suiteadmin]
+Mon Oct 27 12:33:54 2025 [31044][-none-][FATAL] SECURITY: User authentication for suiteadmin failed
+Mon Oct 27 12:33:54 2025 [31044][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[suiteadmin]
+Mon Oct 27 12:41:26 2025 [31044][1][FATAL] Notifications: error sending e-mail, smtp server was not found 
+Tue Oct 28 11:13:31 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID cb2c4a9f-431a-214e-dac4-69005847a2e9, boolean given
+Tue Oct 28 11:13:32 2025 [31044][1][FATAL] Email address save error
+Tue Oct 28 11:16:10 2025 [31044][1][FATAL] SugarPHPMailer encountered an error: Invalid address:  (to): 
+Tue Oct 28 11:22:40 2025 [31044][cb2c4a9f-431a-214e-dac4-69005847a2e9][FATAL] Email address save error
+Tue Oct 28 11:27:17 2025 [31044][1][FATAL] SugarPHPMailer encountered an error: Invalid address:  (to): 
+Tue Oct 28 11:32:25 2025 [31044][1][FATAL] SugarPHPMailer encountered an error: Invalid address:  (to): 
+Tue Oct 28 12:03:10 2025 [31044][1][FATAL] User update error: Temp User is not retrieved at ID e0c1f6d1-63d3-8cbc-3145-690063e16501, boolean given
+Tue Oct 28 12:03:11 2025 [31044][1][FATAL] Email address save error
+Tue Oct 28 12:15:01 2025 [31044][cb2c4a9f-431a-214e-dac4-69005847a2e9][FATAL] Email address save error
+Tue Oct 28 12:27:23 2025 [31044][cb2c4a9f-431a-214e-dac4-69005847a2e9][SECURITY] getDisplayValue - trying to access unauthorized view/module
+Tue Oct 28 12:27:23 2025 [31044][cb2c4a9f-431a-214e-dac4-69005847a2e9][FATAL] Exception handling in C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php:397
+Tue Oct 28 12:27:23 2025 [31044][cb2c4a9f-431a-214e-dac4-69005847a2e9][FATAL] Exception in Controller: Unauthorized
+Tue Oct 28 12:33:32 2025 [31044][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Oct 28 12:33:32 2025 [31044][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Oct 28 12:33:32 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 12:33:32 2025 [31044][1][SECURITY] Log file extension can't be blank.

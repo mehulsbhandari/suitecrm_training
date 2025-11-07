@@ -1,0 +1,262 @@
+Fri Nov  7 11:02:28 2025 [21716][1][FATAL]  After Login - ID - 1 Time- 2025-11-07 11:02:28
+Fri Nov  7 11:31:09 2025 [21716][1][FATAL] ABCD
+Fri Nov  7 11:33:05 2025 [21716][1][FATAL] ABCD
+Fri Nov  7 11:33:27 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:34:06 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:35:49 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:36:25 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:36:53 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:38:03 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:38:56 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:40:23 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:42:17 2025 [21716][1][FATAL] sapient_Tawkto_OutfittersLicense::doValidate() failed: Array
+(
+    [success] => 
+    [result] => Key could not be found locally. Please go to the license configuration tool and enter your key.
+)
+
+Fri Nov  7 11:47:38 2025 [21716][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Fri Nov  7 11:47:44 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:48:13 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:48:13 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:50:33 2025 [21716][1][FATAL] ABCDhttp://abcsoftware.com
+Fri Nov  7 11:53:25 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:53:25 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:55:35 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:55:35 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:55:43 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:55:43 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:56:14 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:56:14 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:56:21 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:56:21 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:57:32 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:57:32 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:57:39 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:57:39 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:58:53 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:58:53 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:58:59 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:58:59 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:59:00 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:59:00 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:59:03 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:59:03 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 11:59:59 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 11:59:59 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:00:13 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:00:13 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:01:14 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:01:14 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:01:14 2025 [21716][1][FATAL] 1
+Fri Nov  7 12:01:32 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:01:32 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:01:32 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => asdasd
+    [password] => asdsa
+    [email] => mehul@gmail.com
+    [message] => asdsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:02:08 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:02:08 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:02:08 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => asdasd
+    [password] => asdsa
+    [email] => mehul@gmail.com
+    [message] => asdsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:02:08 2025 [21716][1][FATAL] Submit ><
+Fri Nov  7 12:02:48 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:02:48 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:02:48 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => asdasd
+    [password] => asdsa
+    [email] => mehul@gmail.com
+    [message] => asdsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:02:48 2025 [21716][1][FATAL] Submit ><
+Fri Nov  7 12:03:02 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:03:02 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:03:02 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => asdasd
+    [password] => asdsa
+    [email] => mehul@gmail.com
+    [message] => asdsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:03:02 2025 [21716][1][FATAL] Submit ><
+Fri Nov  7 12:04:49 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:04:49 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:04:49 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => asdasd
+    [password] => asdsa
+    [email] => mehul@gmail.com
+    [message] => asdsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:04:49 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:05:37 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:05:37 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:05:37 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+)
+
+Fri Nov  7 12:05:37 2025 [21716][1][FATAL] []
+Fri Nov  7 12:05:48 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:05:48 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:05:48 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => asdsa
+    [password] => asdsad
+    [email] => asdsa@gmail.com
+    [message] => asdsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:05:48 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:06:21 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:06:21 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:06:21 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => asdasd
+    [password] => asdas
+    [email] => asdsa@gmail.com
+    [message] => xfsfsfsfd
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:06:21 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:06:41 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:06:41 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:06:41 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => sasdsa
+    [password] => asdsa
+    [email] => mehul@gmail.com
+    [message] => asdsadsad
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:06:41 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:07:50 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:07:50 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:07:50 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+)
+
+Fri Nov  7 12:07:50 2025 [21716][1][FATAL] []
+Fri Nov  7 12:14:32 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:14:32 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:14:32 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+)
+
+Fri Nov  7 12:14:32 2025 [21716][1][FATAL] []
+Fri Nov  7 12:14:32 2025 [21716][1][FATAL] 
+Fri Nov  7 12:14:47 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:14:47 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:14:47 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => mehulsbhandari
+    [password] => 112321
+    [email] => test@gmail.com
+    [message] => adsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:14:47 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:14:47 2025 [21716][1][FATAL] mehulsbhandari
+Fri Nov  7 12:17:39 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:17:39 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:17:39 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => mehulsbhandari
+    [password] => 112321
+    [email] => test@gmail.com
+    [message] => adsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:17:39 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:17:39 2025 [21716][1][FATAL] mehulsbhandari
+Fri Nov  7 12:20:19 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:20:19 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:20:19 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => mehulsbhandari
+    [password] => 112321
+    [email] => test@gmail.com
+    [message] => adsa
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:20:19 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:20:19 2025 [21716][1][FATAL] mehulsbhandari
+Fri Nov  7 12:20:29 2025 [21716][1][FATAL] Pre - My settings
+Fri Nov  7 12:20:29 2025 [21716][1][FATAL] Disp - My settings
+Fri Nov  7 12:20:29 2025 [21716][1][FATAL] Array
+(
+    [module] => Accounts
+    [action] => mysettings
+    [username] => mehulsbhandari123
+    [password] => 112321
+    [email] => test123@gmail.com
+    [message] => adsa123
+    [submitbutton] => Submit
+)
+
+Fri Nov  7 12:20:29 2025 [21716][1][FATAL] [Submit]
+Fri Nov  7 12:20:29 2025 [21716][1][FATAL] mehulsbhandari123
+Fri Nov  7 12:31:18 2025 [21716][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Fri Nov  7 12:33:02 2025 [21716][1][FATAL] ABCDhttp://
+Fri Nov  7 12:34:32 2025 [21716][1][FATAL] IN IF
+Fri Nov  7 12:34:46 2025 [21716][1][FATAL] IN IF
+Fri Nov  7 12:35:10 2025 [21716][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Fri Nov  7 12:35:17 2025 [21716][1][FATAL] IN IF
+Fri Nov  7 12:38:43 2025 [21716][1][FATAL] IN IF
+Fri Nov  7 12:38:59 2025 [21716][1][FATAL] createRelationshipMeta: Metadata for table  does not exist
+Fri Nov  7 12:39:11 2025 [21716][1][FATAL] IN IF
+Fri Nov  7 12:45:26 2025 [21716][-none-][FATAL] This is a fatal message
+Fri Nov  7 12:46:15 2025 [21716][-none-][FATAL] This is a fatal message
+Fri Nov  7 12:46:15 2025 [21716][-none-][FATAL] This is a fatal message

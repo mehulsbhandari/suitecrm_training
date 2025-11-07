@@ -1,0 +1,22 @@
+Mon Nov  3 11:18:01 2025 [21716][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 11:18:01 2025 [21716][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 11:23:50 2025 [21716][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 11:23:50 2025 [21716][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 11:24:25 2025 [21716][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 11:24:25 2025 [21716][1][FATAL] ImapHandler trying to use a non valid resource stream.
+Mon Nov  3 12:09:20 2025 [21716][1][FATAL] Email address save error
+Mon Nov  3 12:09:36 2025 [21716][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Mon Nov  3 12:09:36 2025 [21716][1][SECURITY] Setting logger_file_ext to '.log'.
+Mon Nov  3 12:09:36 2025 [21716][1][SECURITY] Setting logger_file_name to ''.
+Mon Nov  3 12:09:36 2025 [21716][1][SECURITY] Log file extension can't be blank.
+Mon Nov  3 12:10:42 2025 [21716][1][FATAL] Email address save error
+Mon Nov  3 12:11:10 2025 [21716][1][FATAL] Email address save error
+Mon Nov  3 12:19:22 2025 [21716][-none-][FATAL] SECURITY: User authentication for Mehul failed
+Mon Nov  3 12:19:22 2025 [21716][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[Mehul]
+Mon Nov  3 12:21:52 2025 [21716][1][FATAL] Email address save error
+Mon Nov  3 12:38:25 2025 [21716][-none-][FATAL] SECURITY: User authentication for vaibhav failed
+Mon Nov  3 12:38:25 2025 [21716][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[vaibhav]
+Mon Nov  3 12:38:29 2025 [21716][-none-][FATAL] SECURITY: User authentication for Vaibhav failed
+Mon Nov  3 12:38:29 2025 [21716][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[Vaibhav]
+Mon Nov  3 12:50:44 2025 [21716][-none-][FATAL] SECURITY: User authentication for Mehul failed
+Mon Nov  3 12:50:45 2025 [21716][-none-][FATAL] FAILED LOGIN:attempts[1], ip[::1], username[Mehul]

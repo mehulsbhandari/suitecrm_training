@@ -1,0 +1,57 @@
+Tue Oct 28 12:56:17 2025 [31044][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Oct 28 12:56:17 2025 [31044][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Oct 28 12:56:17 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 12:56:17 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 12:58:20 2025 [31044][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Oct 28 12:58:20 2025 [31044][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Oct 28 12:58:20 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 12:58:20 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 13:00:02 2025 [31044][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Oct 28 13:00:02 2025 [31044][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Oct 28 13:00:02 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 13:00:02 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 13:00:02 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 13:00:02 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 13:00:45 2025 [31044][1][FATAL] Failed to retrieve ElasticSearch options
+Tue Oct 28 13:00:57 2025 [31044][1][FATAL] Failed to retrieve ElasticSearch options
+Tue Oct 28 13:01:04 2025 [31044][1][FATAL] Failed to retrieve ElasticSearch options
+Tue Oct 28 13:02:00 2025 [31044][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Oct 28 13:02:00 2025 [31044][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Oct 28 13:02:00 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 13:02:00 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 13:02:00 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 13:02:00 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 13:02:11 2025 [31044][1][FATAL] [ERROR] [SearchThrowableHandler] Failed to connect to the Elasticsearch server.
+Tue Oct 28 13:02:11 2025 [31044][1][FATAL] [ERROR] [SearchThrowableHandler] Elasticsearch\Common\Exceptions\NoNodesAvailableException: No alive nodes found in your cluster in C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\ConnectionPool\StaticNoPingConnectionPool.php:64
+Stack trace:
+#0 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Transport.php(82): Elasticsearch\ConnectionPool\StaticNoPingConnectionPool->nextConnection()
+#1 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Transport.php(99): Elasticsearch\Transport->getConnection()
+#2 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Connections\Connection.php(296): Elasticsearch\Transport->performRequest('POST', '/accounts%2Ccal...', Array, '{"stored_fields...', Array)
+#3 C:\wamp64\www\SuiteCRM_Training\vendor\react\promise\src\Internal\FulfilledPromise.php(47): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}(Array)
+#4 C:\wamp64\www\SuiteCRM_Training\vendor\ezimuel\ringphp\src\Future\CompletedFutureValue.php(66): React\Promise\Internal\FulfilledPromise->then(Object(Closure), NULL)
+#5 C:\wamp64\www\SuiteCRM_Training\vendor\ezimuel\ringphp\src\Core.php(341): GuzzleHttp\Ring\Future\CompletedFutureValue->then(Object(Closure), NULL, NULL)
+#6 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Connections\Connection.php(264): GuzzleHttp\Ring\Core::proxy(Object(GuzzleHttp\Ring\Future\CompletedFutureArray), Object(Closure))
+#7 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Connections\Connection.php(241): Elasticsearch\Connections\Connection->Elasticsearch\Connections\{closure}(Array, Object(Elasticsearch\Connections\Connection), Object(Elasticsearch\Transport), Array)
+#8 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Transport.php(109): Elasticsearch\Connections\Connection->performRequest('POST', '/accounts%2Ccal...', Array, '{"stored_fields...', Array, Object(Elasticsearch\Transport))
+#9 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Client.php(1924): Elasticsearch\Transport->performRequest('POST', '/accounts%2Ccal...', Array, Array, Array)
+#10 C:\wamp64\www\SuiteCRM_Training\vendor\elasticsearch\elasticsearch\src\Elasticsearch\Client.php(1353): Elasticsearch\Client->performRequest(Object(Elasticsearch\Endpoints\Search))
+#11 C:\wamp64\www\SuiteCRM_Training\lib\Search\ElasticSearch\ElasticSearchEngine.php(161): Elasticsearch\Client->search(Array)
+#12 C:\wamp64\www\SuiteCRM_Training\lib\Search\ElasticSearch\ElasticSearchEngine.php(81): SuiteCRM\Search\ElasticSearch\ElasticSearchEngine->runElasticSearch(Array)
+#13 C:\wamp64\www\SuiteCRM_Training\lib\Search\SearchEngine.php(78): SuiteCRM\Search\ElasticSearch\ElasticSearchEngine->search(Object(SuiteCRM\Search\SearchQuery))
+#14 C:\wamp64\www\SuiteCRM_Training\lib\Search\SearchWrapper.php(95): SuiteCRM\Search\SearchEngine->searchAndDisplay(Object(SuiteCRM\Search\SearchQuery))
+#15 C:\wamp64\www\SuiteCRM_Training\modules\Home\Search.php(50): SuiteCRM\Search\SearchWrapper::searchAndDisplay(Object(SuiteCRM\Search\SearchQuery))
+#16 C:\wamp64\www\SuiteCRM_Training\modules\Home\UnifiedSearch.php(41): require_once('C:\\wamp64\\www\\S...')
+#17 C:\wamp64\www\SuiteCRM_Training\include\MVC\View\SugarView.php(824): include_once('C:\\wamp64\\www\\S...')
+#18 C:\wamp64\www\SuiteCRM_Training\include\MVC\View\views\view.classic.php(72): SugarView->includeClassicFile('modules/Home/Un...')
+#19 C:\wamp64\www\SuiteCRM_Training\include\MVC\View\SugarView.php(210): ViewClassic->display()
+#20 C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php(432): SugarView->process()
+#21 C:\wamp64\www\SuiteCRM_Training\include\MVC\Controller\SugarController.php(363): SugarController->processView()
+#22 C:\wamp64\www\SuiteCRM_Training\include\MVC\SugarApplication.php(101): SugarController->execute()
+#23 C:\wamp64\www\SuiteCRM_Training\index.php(52): SugarApplication->execute()
+#24 {main}
+Tue Oct 28 13:04:00 2025 [31044][1][SECURITY] Invalid ext  logger_file_ext : ''.
+Tue Oct 28 13:04:00 2025 [31044][1][SECURITY] Setting logger_file_ext to '.log'.
+Tue Oct 28 13:04:00 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 13:04:00 2025 [31044][1][SECURITY] Log file extension can't be blank.
+Tue Oct 28 13:04:00 2025 [31044][1][SECURITY] Setting logger_file_name to ''.
+Tue Oct 28 13:04:00 2025 [31044][1][SECURITY] Log file extension can't be blank.

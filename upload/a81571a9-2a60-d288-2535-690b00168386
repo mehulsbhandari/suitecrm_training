@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VEVENT
+DTSTART:20240513T050000Z
+DTEND:20240513T053000Z
+DTSTAMP:20240510T090507Z
+ORGANIZER;CN=Credence InfoSol:mailto:credenceinfosol@gmail.com
+UID:ns1h9i6fugm22jh05ro6p8ua4s@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Credence InfoSol;X-NUM-GUESTS=0:mailto:credenceinfosol@gmail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=mehulsbhandari10@gmail.com;X-NUM-GUESTS=0:mailto:mehulsbhandari10@g
+ mail.com
+X-MICROSOFT-CDO-OWNERAPPTID:1455710411
+CREATED:20240510T090505Z
+DESCRIPTION:Event Name: 30 Minute Meeting\n\nPlease share anything that wil
+ l help prepare for our meeting.: testing\n\nNeed to make changes to this ev
+ ent?\nCancel: https://calendly.com/cancellations/0de4d3d3-e4e1-4937-88fb-6b
+ 6bfb4f1f15\nReschedule: https://calendly.com/reschedulings/0de4d3d3-e4e1-49
+ 37-88fb-6b6bfb4f1f15\n\nPowered by Calendly.com\n
+LAST-MODIFIED:20240510T090505Z
+LOCATION:
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:test and Credence InfoSol
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
